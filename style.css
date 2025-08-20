@@ -1,0 +1,140 @@
+/* إعدادات أساسية */
+body {
+    margin: 0;
+    font-family: "Cairo", Arial, sans-serif;
+    background: #f9fafb;
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    direction: rtl;
+  }
+  
+  /* الحاوية */
+  .game-container {
+    width: 95%;
+    max-width: 600px;
+    background: #fff;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    padding: 20px;
+  }
+  
+  /* الرأس */
+  header {
+    text-align: center;
+    margin-bottom: 15px;
+  }
+  header h1 {
+    font-size: 22px;
+    margin: 0;
+    color: #00695c;
+  }
+  header p {
+    font-size: 14px;
+    color: #555;
+  }
+  
+  /* الإحصائيات */
+  .stats {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    font-size: 16px;
+    font-weight: bold;
+  }
+  
+  /* شريط التقدم */
+  .progress {
+    width: 100%;
+    background: #e0e0e0;
+    border-radius: 10px;
+    height: 10px;
+    margin-bottom: 20px;
+  }
+  #progress-bar {
+    width: 0%;
+    height: 100%;
+    background: #4caf50;
+    border-radius: 10px;
+    transition: width 0.3s ease;
+  }
+  
+  /* صندوق السؤال */
+  .question-box {
+    background: #f1f8e9;
+    border: 2px solid #aed581;
+    border-radius: 15px;
+    padding: 15px;
+    margin-bottom: 15px;
+  }
+  .question-box h2 {
+    font-size: 18px;
+    margin: 0 0 15px;
+  }
+  
+  /* الاختيارات */
+  .choices {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .choice {
+    padding: 12px;
+    background: #fafafa;
+    border: 1px solid #ccc;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  .choice:hover {
+    background: #e8f5e9;
+  }
+  .choice.correct {
+    background: #c8e6c9;
+    border-color: #2e7d32;
+    color: #2e7d32;
+  }
+  .choice.wrong {
+    background: #ffcdd2;
+    border-color: #c62828;
+    color: #c62828;
+  }
+  
+  /* الأزرار */
+  .controls {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 15px;
+  }
+  button {
+    flex: 1;
+    margin: 0 5px;
+    padding: 12px;
+    border: none;
+    border-radius: 12px;
+    background: #00796b;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  button:hover {
+    background: #004d40;
+  }
+  
+  /* للموبايل */
+  @media (max-width: 480px) {
+    header h1 {
+      font-size: 18px;
+    }
+    .question-box h2 {
+      font-size: 16px;
+    }
+    button {
+      font-size: 14px;
+      padding: 10px;
+    }
+  }
+  
